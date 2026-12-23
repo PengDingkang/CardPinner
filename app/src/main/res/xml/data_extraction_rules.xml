@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 12+: pins, card snapshots and card faces must not be restored onto another device. -->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="sharedpref" path="card_pinner_prefs.xml" />
+        <exclude domain="sharedpref" path="card_art_index.xml" />
+        <exclude domain="file" path="card_art/" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="sharedpref" path="card_pinner_prefs.xml" />
+        <exclude domain="sharedpref" path="card_art_index.xml" />
+        <exclude domain="file" path="card_art/" />
+    </device-transfer>
+</data-extraction-rules>

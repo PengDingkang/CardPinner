@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/settingsRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:id="@+id/settingsHeader"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/bg_window"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="4dp"
+        android:paddingTop="8dp"
+        android:paddingEnd="16dp"
+        android:paddingBottom="4dp">
+
+        <ImageButton
+            android:id="@+id/btnBack"
+            style="@style/Widget.CardPinner.IconButton"
+            android:contentDescription="@string/close"
+            android:src="@drawable/ic_arrow_back" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:layout_weight="1"
+            android:text="@string/settings_title"
+            android:textColor="@color/text_primary"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <View
+        android:id="@+id/settingsDivider"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:alpha="0"
+        android:background="@color/stroke_card" />
+
+    <ScrollView
+        android:id="@+id/settingsScroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:paddingHorizontal="16dp"
+        android:paddingTop="8dp"
+        android:paddingBottom="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                style="@style/Widget.CardPinner.SectionTitle"
+                android:text="@string/settings_section_pinning" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_surface_card"
+                android:orientation="vertical"
+                android:paddingHorizontal="16dp"
+                android:paddingVertical="8dp">
+
+                <androidx.appcompat.widget.SwitchCompat
+                    android:id="@+id/switchPerEntry"
+                    style="@style/Widget.CardPinner.SettingSwitch"
+                    android:text="@string/per_entry_pins"
+                    app:switchPadding="12dp" />
+
+                <TextView
+                    style="@style/Widget.CardPinner.SettingSummary"
+                    android:text="@string/per_entry_pins_summary" />
+
+                <View style="@style/Widget.CardPinner.Divider" />
+
+                <androidx.appcompat.widget.SwitchCompat
+                    android:id="@+id/switchSkipIsland"
+                    style="@style/Widget.CardPinner.SettingSwitch"
+                    android:text="@string/skip_island_for_bank"
+                    app:switchPadding="12dp" />
+
+                <TextView
+                    style="@style/Widget.CardPinner.SettingSummary"
+                    android:text="@string/skip_island_summary" />
+
+                <View style="@style/Widget.CardPinner.Divider" />
+
+                <androidx.appcompat.widget.SwitchCompat
+                    android:id="@+id/switchStopTransit"
+                    style="@style/Widget.CardPinner.SettingSwitch"
+                    android:text="@string/stop_transit_for_bank"
+                    app:switchPadding="12dp" />
+
+                <TextView
+                    style="@style/Widget.CardPinner.SettingSummary"
+                    android:text="@string/stop_transit_summary" />
+
+                <View style="@style/Widget.CardPinner.Divider" />
+
+                <androidx.appcompat.widget.SwitchCompat
+                    android:id="@+id/switchSyncEse"
+                    style="@style/Widget.CardPinner.SettingSwitch"
+                    android:text="@string/sync_ese_non_secure"
+                    app:switchPadding="12dp" />
+
+                <TextView
+                    style="@style/Widget.CardPinner.SettingSummary"
+                    android:text="@string/sync_ese_summary" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/Widget.CardPinner.SectionTitle"
+                android:text="@string/settings_section_status" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_surface_card"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:id="@+id/tvFramework"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/text_primary"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvScope"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:id="@+id/tvRunningTargets"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:id="@+id/tvScopeError"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:textColor="@color/status_inactive_fg"
+                    android:textSize="13sp"
+                    android:visibility="gone" />
+
+                <Button
+                    android:id="@+id/btnRequestScope"
+                    style="@style/Widget.CardPinner.ActionButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="@string/request_scope"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/Widget.CardPinner.SectionTitle"
+                android:text="@string/settings_section_feedback" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_surface_card"
+                android:orientation="vertical"
+                android:paddingHorizontal="16dp"
+                android:paddingVertical="8dp">
+
+                <androidx.appcompat.widget.SwitchCompat
+                    android:id="@+id/switchVerboseLog"
+                    style="@style/Widget.CardPinner.SettingSwitch"
+                    android:text="@string/verbose_logging"
+                    app:switchPadding="12dp" />
+
+                <TextView
+                    style="@style/Widget.CardPinner.SettingSummary"
+                    android:text="@string/verbose_logging_summary" />
+
+                <View style="@style/Widget.CardPinner.Divider" />
+
+                <TextView
+                    style="@style/Widget.CardPinner.SettingSummary"
+                    android:layout_marginTop="8dp"
+                    android:text="@string/export_logs_summary" />
+
+                <Button
+                    android:id="@+id/btnExportLogs"
+                    style="@style/Widget.CardPinner.ActionButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="8dp"
+                    android:text="@string/export_logs" />
+
+                <TextView
+                    android:id="@+id/tvExportStatus"
+                    style="@style/Widget.CardPinner.SettingSummary"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/Widget.CardPinner.SectionTitle"
+                android:text="@string/settings_section_about" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_surface_card"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:id="@+id/tvModuleVersion"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/text_primary"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:id="@+id/tvTargetVersion"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="13sp" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

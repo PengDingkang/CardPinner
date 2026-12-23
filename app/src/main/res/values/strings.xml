@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">刷卡置顶</string>
+    <string name="xposed_description">置顶小米智能卡中已保存的公交卡、银行卡或门禁卡，使其在 NFC 贴卡或双击电源键时首先弹出（保留银联卡指纹验证）。</string>
+    <string name="tile_label">刷卡置顶</string>
+
+    <!-- Module status -->
+    <string name="status_active">模块已生效 · 已授权小米智能卡</string>
+    <string name="status_needs_scope">未授权小米智能卡 · 点击授权</string>
+    <string name="status_inactive">模块未激活 · 请在 LSPosed 中启用</string>
+    <string name="status_error">框架服务不可用：%1$s</string>
+    <string name="request_scope">授权小米智能卡作用域</string>
+    <string name="scope_request_pending">正在请求授权…</string>
+    <string name="scope_request_failed">授权未完成，请重试。</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title">先连接小米智能卡</string>
+    <string name="onboarding_summary">为小米智能卡中的卡片设置置顶顺序，需要在 LSPosed 中把小米智能卡加入作用域。</string>
+    <string name="onboarding_package">com.miui.tsmclient</string>
+    <string name="onboarding_security">银行卡指纹验证始终保留。模块仅调整卡片顺序，不会修改银行卡安全属性或跳过付款验证。</string>
+    <string name="onboarding_skip">暂时跳过</string>
+
+    <!-- Main screen -->
+    <string name="action_refresh">刷新卡片</string>
+    <string name="action_settings">设置</string>
+    <string name="action_open_swipe_page">打开刷卡页</string>
+    <string name="action_show_grid">切换为网格</string>
+    <string name="action_show_list">切换为列表</string>
+    <string name="enable_pinning">刷卡时首位显示</string>
+    <string name="hero_disabled">置顶已关闭 · 刷卡页按小米智能卡默认顺序</string>
+    <string name="hero_no_card">未选择卡片 · 刷卡页按小米智能卡默认顺序</string>
+    <string name="hero_no_card_title">跟随小米智能卡默认</string>
+    <string name="hero_secure">需指纹验证</string>
+    <string name="hero_non_secure">免验证</string>
+    <string name="hero_caption">%1$s · %2$s</string>
+    <string name="hero_card_missing">这张卡不在最近同步的卡片中</string>
+    <string name="face_empty">未选择卡片</string>
+    <string name="follow_default">跟随默认</string>
+    <string name="section_cards">选择卡片</string>
+    <string name="scenario_rf_on">NFC 贴卡</string>
+    <string name="scenario_double_click">双击电源键</string>
+    <string name="scenario_other">其他入口</string>
+    <string name="sync_summary">%1$d 张卡片 · 同步于 %2$s</string>
+    <string name="sync_never">尚未同步卡片</string>
+    <string name="default_option_title">不置顶</string>
+    <string name="default_option_subtitle">跟随小米智能卡的默认卡片顺序</string>
+    <string name="empty_cards_hint">暂未同步到卡片。确认已在 LSPosed 中勾选小米智能卡后，点右上角刷新，或打开一次刷卡页。</string>
+    <string name="toast_pinned">已置顶：%1$s</string>
+    <string name="toast_pinned_entry">%1$s 已置顶：%2$s</string>
+    <string name="toast_pin_cleared">已改为跟随默认</string>
+    <string name="toast_sync_requested">已请求同步。小米智能卡未运行时，打开一次刷卡页即可同步。</string>
+    <string name="toast_cards_synced">卡片列表已同步</string>
+    <string name="toast_swipe_page_failed">无法打开小米智能卡刷卡页</string>
+    <string name="card_details">卡片详情</string>
+    <string name="card_info_content_description">查看 %1$s 详情</string>
+
+    <!-- Card details -->
+    <string name="detail_type">类型：%1$s</string>
+    <string name="detail_number">卡号：尾号 %1$s</string>
+    <string name="detail_sub_name">副名称：%1$s</string>
+    <string name="detail_secure">付款验证：需指纹验证</string>
+    <string name="detail_non_secure">付款验证：免验证（非安全卡）</string>
+    <string name="detail_aid">AID：%1$s</string>
+    <string name="detail_card_id">卡片 ID：%1$s</string>
+    <string name="detail_art_synced">卡面：已同步</string>
+    <string name="detail_art_missing">卡面：未同步，打开一次刷卡页后自动获取</string>
+    <string name="detail_bank_note">银行卡置顶后仍需通过小米智能卡原生指纹验证才能付款。</string>
+    <string name="detail_original_name">原名称：%1$s</string>
+    <string name="close">关闭</string>
+
+    <!-- Card aliases -->
+    <string name="action_set_alias">设置别名</string>
+    <string name="action_edit_alias">修改别名</string>
+    <string name="alias_dialog_title">卡片别名</string>
+    <string name="alias_dialog_message">别名只在本模块的主页、磁贴和桌面快捷方式中显示，不会修改小米智能卡里的卡片名称。留空则使用原名称。</string>
+    <string name="alias_clear">清除别名</string>
+    <string name="save">保存</string>
+    <string name="cancel">取消</string>
+    <string name="toast_alias_saved">别名已设为：%1$s</string>
+    <string name="toast_alias_cleared">已恢复原名称</string>
+
+    <!-- Launcher shortcuts -->
+    <string name="shortcut_card_removed">这张卡已不在小米智能卡中</string>
+    <string name="shortcut_card_missing">找不到这张卡，请先在模块中刷新卡片</string>
+
+    <!-- eSE status -->
+    <string name="ese_sync_pending">eSE 默认卡：等待小米智能卡同步</string>
+    <string name="ese_sync_retry">eSE 默认卡：上次同步失败，小米智能卡下次启动时重试</string>
+    <string name="ese_sync_applied">eSE 默认卡：已同步 · %1$s</string>
+    <string name="ese_sync_saved_only">eSE 默认卡：已写入小米智能卡设置，下次初始化 eSE 时生效 · %1$s</string>
+    <string name="ese_sync_card_missing">eSE 默认卡：未同步，小米智能卡中找不到这张卡</string>
+    <string name="ese_sync_card_missing_retry">eSE 默认卡：小米智能卡中暂未找到这张卡，打开刷卡页时重试</string>
+    <string name="ese_sync_rejected_secure">eSE 默认卡：未同步，这张卡需要验证</string>
+    <string name="ese_sync_unsupported">eSE 默认卡：未同步，当前小米智能卡版本不支持</string>
+    <string name="transit_standby_inactive">交通卡未在后台待命 · 过闸前先验证银行卡（%1$s 确认）</string>
+    <string name="transit_standby_entered_kept">进站用的交通卡保留到出站，出站后再停用（%1$s 确认）</string>
+    <string name="transit_standby_pin_unavailable">小米智能卡中找不到置顶的银行卡，交通卡照常待命，请重新选卡</string>
+    <string name="transit_standby_entry_unreadable">读不到小米智能卡的进站记录，这次没有停用交通卡，交通卡可能在待命</string>
+    <string name="transit_standby_failed">停用交通卡失败，交通卡可能仍在待命</string>
+    <string name="transit_standby_unsupported">当前小米智能卡版本不支持停用交通卡，交通卡照常待命</string>
+    <string name="transit_standby_waiting">已开启停用交通卡，等待小米智能卡确认</string>
+    <string name="transit_standby_module_inactive">模块未在小米智能卡中生效，交通卡照常待命</string>
+
+    <!-- Settings -->
+    <string name="settings_title">设置</string>
+    <string name="settings_section_pinning">置顶</string>
+    <string name="per_entry_pins">按入口分别置顶</string>
+    <string name="per_entry_pins_summary">为 NFC 贴卡、双击电源键和其他入口分别选择卡片。关闭后所有入口使用同一张卡，各入口的选择会保留。</string>
+    <string name="skip_island_for_bank">置顶银行卡时跳过超级岛延时</string>
+    <string name="skip_island_summary">贴 POS 机时立刻弹出刷卡页并拉起指纹验证，不再被交通卡胶囊拦截。</string>
+    <string name="stop_transit_for_bank">置顶银行卡时停用交通卡</string>
+    <string name="stop_transit_summary">NFC 贴卡置顶银行卡时，交通卡不在后台待命：没验证银行卡就贴闸机，读卡器找不到可用的卡，不会误扣交通卡。已用交通卡进站的保留到出站。要用交通卡时在刷卡页手动选择；关机后也不能刷交通卡。</string>
+    <string name="sync_ese_non_secure">同步 eSE 默认卡</string>
+    <string name="sync_ese_summary">NFC 贴卡置顶非安全卡（交通卡、门禁卡）时，把它设为息屏刷卡的默认卡。银行卡始终需要指纹验证。</string>
+    <string name="settings_section_status">模块状态</string>
+    <string name="settings_framework">%1$s %2$s · 框架 API %3$d</string>
+    <string name="settings_framework_missing">XposedService 未连接</string>
+    <string name="settings_scope_ok">作用域：已包含小米智能卡</string>
+    <string name="settings_scope_missing">作用域：缺少小米智能卡</string>
+    <string name="settings_running">运行中的 Hook 进程：%1$s</string>
+    <string name="settings_running_none">小米智能卡当前未运行</string>
+    <string name="settings_section_feedback">反馈</string>
+    <string name="verbose_logging">详细日志</string>
+    <string name="verbose_logging_summary">记录每次刷卡时模块的判断过程。遇到问题时打开，复现一次后导出日志。日志不含卡号、卡名、AID 等卡片信息。</string>
+    <string name="export_logs">导出日志</string>
+    <string name="export_logs_summary">把版本、设置状态和小米智能卡中的模块日志保存为文本文件，反馈问题时附上。</string>
+    <string name="export_logs_collecting">正在收集小米智能卡的日志…</string>
+    <string name="export_logs_done">已导出，包含 %1$d 个小米智能卡进程的日志</string>
+    <string name="export_logs_partial">已导出，但有 %1$d 个小米智能卡进程没有返回日志</string>
+    <string name="export_logs_no_target">已导出，但小米智能卡未运行，没有它的日志。打开一次刷卡页后再导出。</string>
+    <string name="export_logs_failed">导出失败，请换一个保存位置再试</string>
+    <string name="settings_section_about">关于</string>
+    <string name="settings_module_version">模块版本：%1$s</string>
+    <string name="settings_target_version">小米智能卡版本：%1$s</string>
+    <string name="unknown">未知</string>
+</resources>

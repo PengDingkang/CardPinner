@@ -1,0 +1,27 @@
+# Local living progress & pitfalls journal (never commit)
+.local/
+
+# Gradle & Android build outputs
+.gradle/
+build/
+app/build/
+local.properties
+captures/
+
+# IDE files
+.idea/
+*.iml
+.cxx/
+
+# Signing keys
+*.jks
+*.keystore
+*.p12
+*.pfx
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Python artifacts
+__pycache__/

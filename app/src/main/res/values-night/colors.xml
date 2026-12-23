@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_window">#111318</color>
+    <color name="bg_card">#1C2026</color>
+    <color name="bg_card_selected">#1B2D45</color>
+    <color name="stroke_card">#2C333D</color>
+    <color name="stroke_selected">#5B9DFF</color>
+    <color name="text_primary">#ECEFF4</color>
+    <color name="text_secondary">#9AA5B4</color>
+    <color name="accent">#5B9DFF</color>
+    <color name="on_accent">#10243E</color>
+    <color name="ripple">#385B9DFF</color>
+    <color name="ripple_on_accent">#3310243E</color>
+    <color name="status_active_bg">#173321</color>
+    <color name="status_active_fg">#7CD992</color>
+    <color name="status_inactive_bg">#3B1C1B</color>
+    <color name="status_inactive_fg">#F28B82</color>
+    <color name="status_warn_bg">#3A2E12</color>
+    <color name="status_warn_fg">#FCD34D</color>
+    <color name="badge_bg">#272D36</color>
+    <color name="ic_launcher_bg">#1A73E8</color>
+</resources>

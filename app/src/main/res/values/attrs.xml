@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="CardFaceView">
+        <!-- Width divided by height. ISO/IEC 7810 ID-1 cards are 1.586. -->
+        <attr name="faceAspectRatio" format="float" />
+        <!-- Small thumbnails hide the number line and shrink the generated text. -->
+        <attr name="faceCompact" format="boolean" />
+    </declare-styleable>
+</resources>
